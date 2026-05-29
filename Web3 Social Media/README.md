@@ -1,6 +1,6 @@
 # SocialDApp - Decentralized Social Media Dapp
 
-Build & Deploy Decentralized (Web3) Social Media DApp | Solidity, Next.js, Hardhat, Wagmi Tutorial (Full Stack Web3 Project)
+Build & Deploy Decentralized (Web3) Social Media DApp | Solidity, Next.js, Hardhat
 
 A beautiful, feature-rich decentralized social media platform built with Next.js, Tailwind CSS, and integrated with your Solidity smart contract. Users can create profiles, share posts with media, follow each other, join groups, and send messages - all stored on the blockchain.
 ## 🚀 Features
