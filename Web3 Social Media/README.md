@@ -3,21 +3,6 @@
 Build & Deploy Decentralized (Web3) Social Media DApp | Solidity, Next.js, Hardhat, Wagmi Tutorial (Full Stack Web3 Project)
 
 A beautiful, feature-rich decentralized social media platform built with Next.js, Tailwind CSS, and integrated with your Solidity smart contract. Users can create profiles, share posts with media, follow each other, join groups, and send messages - all stored on the blockchain.
-
-## Project Overview
-
-![alt text](https://www.daulathussain.com/wp-content/uploads/2025/06/Build-Deploy-Decentralized-Web3-Social-Media-DApp-Solidity-Next.js-Hardhat-Wagmi-Tutorial-Full-Stack-Web3-Project.jpg)
-
-## Instruction
-
-Kindly follow the following Instructions to run the project in your system and install the necessary requirements
-
-- [Final Source Code](<https://www.theblockchaincoders.com/sourceCode/build-and-deploy-decentralized-(web3)-social-media-dapp-or-solidity-next.js-hardhat-wagmi-tutorial-(full-stack-web3-project)>)
-
-#### Setup Video
-
-- [Final Code Setup video](https://youtu.be/2MZZ4MDlKh8?si=s037n78lvBXAYVvs)
-
 ## 🚀 Features
 
 Learn how to build and deploy a fully functional Blockchain Social Media DApp using Solidity, Next.js, Hardhat, and Wagmi! In this complete Web3 full-stack tutorial, you'll create a decentralized platform where users can create posts, like, comment, and connect their wallets—all on-chain.
@@ -64,30 +49,6 @@ Before you begin, ensure you have:
 - WalletConnect Project ID
 - Your deployed smart contract address
 
-### CHECK ADVANCE SOCIAL MEDIA DAPP
-
-```
-  PROJECT: ADVANCE SOCIAL MEDIA DAPP
-  Code: https://www.theblockchaincoders.com/sourceCode/build-social-media-website-using-html-css-javascript
-  VIDEO: https://youtu.be/U2tFXrwHDQ0?si=nlo7CpbbFidFzce4
-```
-
-#### Deploying Dapp
-
-```
-  WATCH: Hostinger
-  Get : Discount 75%
-  URL: https://www.hostg.xyz/aff_c?offer_id=6&aff_id=139422
-```
-
-### MULTI-CURRENCY ICO DAPP
-
-```
-  PROJECT: MULTI-CURRENCY ICO DAPP
-  Code: https://www.theblockchaincoders.com/sourceCode/multi-currency-ico-dapp-using-next.js-solidity-and-wagmi
-  VIDEO: https://youtu.be/j8NO8ea5zVo?si=jCmvfXmpmefwjhO5
-```
-
 #### Install Vs Code Editor
 
 ```
@@ -101,21 +62,6 @@ Before you begin, ensure you have:
   NodeJs: v18.17.1 / LATEST
   NPM: 8.19.2
   URL: https://nodejs.org/en/download
-  Video: https://youtu.be/PIR0oBVowXU?si=9eNdR29u37F2ujJJ
-```
-
-#### FINAL SOURCE CODE
-
-```
-  SETUP VIDEO: https://youtu.be/2MZZ4MDlKh8?si=s037n78lvBXAYVvs
-  URL: https://www.theblockchaincoders.com/sourceCode/build-and-deploy-decentralized-(web3)-social-media-dapp-or-solidity-next.js-hardhat-wagmi-tutorial-(full-stack-web3-project)
-```
-
-All you need to follow the complete project and follow the instructions which are explained in the tutorial by Daulat
-
-## Final Code Instruction
-
-If you download the final source code then you can follow the following instructions to run the Dapp successfully
 
 #### PINATA IPFS
 
